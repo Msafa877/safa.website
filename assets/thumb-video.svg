@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d3b4a"/>
+      <stop offset="100%" stop-color="#061b19"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#g)"/>
+  <g fill="none" stroke="#d8b45c" stroke-opacity="0.3">
+    <path d="M240 20 L460 150 L240 280 L20 150 Z"/>
+    <circle cx="240" cy="140" r="86" stroke-dasharray="5 8"/>
+  </g>
+  <polygon points="215,98 285,140 215,182" fill="#f0d28a" opacity="0.92"/>
+  <text x="240" y="268" text-anchor="middle" fill="#d8b45c" font-size="18" font-family="Consolas, monospace">MP4 · VIDEO</text>
+</svg>
